@@ -1,0 +1,208 @@
+/* ========== GLOBAL STYLES ========== */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+
+  /* Background image */
+  background-image: url("https://i.pinimg.com/736x/91/0d/25/910d25a04a1cb13109b1c55f7e96b113.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: rgb(225, 225, 225); /* text color for readability */
+}
+
+/* ========== SONG LIST (HORIZONTAL) ========== */
+.songs-list {
+  display: flex; /* horizontal layout */
+  flex-direction: row; /* side by side */
+  flex-wrap: wrap; /* wrap to next line if too many cards */
+  justify-content: center; /* center cards horizontally */
+  gap: 20px; /* space between cards */
+  padding: 20px;
+}
+
+/* ========== SONG CARD ========== */
+.song-card {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column; /* stack title, singer, link vertically */
+  align-items: center; /* center boxes inside card */
+  gap: 10px;
+  width: max-content; /* card width fits content */
+  transition: all 0.3s ease;
+}
+
+/* ========== TITLE BOX ========== */
+.song-title-box {
+  display: inline-block;
+  max-width: 280px;
+  width: auto;
+  background-color: rgba(35, 170, 64, 0.8);
+  color: black;
+  font-weight: bold;
+  font-size: 30px;
+  padding: 5px 10px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.song-title-box:hover {
+  background-color: rgb(104, 249, 8);
+  transform: scale(1.05);
+}
+
+/* ========== SINGER BOX ========== */
+.song-artist-box {
+  display: inline-block;
+  max-width: 280px;
+  width: auto;
+  background-color: rgba(0, 128, 255, 0.8);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 5px 0 10px 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.song-artist-box:hover {
+  background-color: rgba(0, 128, 255, 1);
+  transform: scale(1.03);
+}
+
+/* ========== LINK BOX ========== */
+.song-link-box {
+  display: inline-block;
+  max-width: 280px;
+  width: auto;
+  background-color: rgba(0, 200, 100, 0.8);
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.song-link-box a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.song-link-box:hover {
+  background-color: rgba(0, 200, 100, 1);
+  transform: scale(1.03);
+}
+.lyrics-toggle-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: rgba(255, 165, 0, 0.9); /* orange button */
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lyrics-toggle-btn:hover {
+  background-color: orange;
+  transform: scale(1.05);
+  color: white;
+}
+
+.lyrics-box {
+  margin-top: 10px;
+  background-color: rgba(50, 50, 50, 0.7);
+  padding: 10px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  text-align: left;
+  max-width: 250px;
+}
+.lyrics-toggle-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: rgba(255, 215, 0, 0.9);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.lyrics-toggle-btn:hover {
+  background-color: orange;
+  transform: scale(1.05);
+}
+
+.lyrics-box {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: rgba(50, 50, 50, 0.7);
+  border-radius: 8px;
+  font-size: 14px;
+  color: #fff;
+  line-height: 1.4;
+  max-width: 300px;
+}
+.search-bar {
+  padding: 8px 12px;
+  margin: 20px 0;
+  border-radius: 8px;
+  border: none;
+  width: 60%;
+  max-width: 400px;
+  font-size: 16px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.no-results {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffdddd;
+}
+.show-image-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: rgba(200, 100, 255, 0.8);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.show-image-btn:hover {
+  background-color: rgba(200, 100, 255, 1);
+  transform: scale(1.05);
+}
+
+.singer-image {
+  margin-top: 10px;
+}
+
+.singer-image img {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: 0.3s ease-in-out;
+}
